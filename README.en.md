@@ -123,3 +123,5 @@ Deployment downloads these weights, totaling about 29.4 GB. Refer to each upstre
 | VAE | `minimax_h3_image_vae_fp16.safetensors` |
 
 [ComfyUI](https://github.com/Comfy-Org/ComfyUI) · [MiniMax H3 Image weights](https://huggingface.co/Comfy-Org/MiniMax-H3-Image) · [Cloudflared](https://github.com/cloudflare/cloudflared) · [DM Sans font license](H3Studio/Resources/OFL.txt)
+
+[MITNC-1.0](LICENSE) · [Independent work by bennix only / 仅限 bennix 可独立授权的原创内容](LICENSING.md)
